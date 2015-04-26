@@ -36,7 +36,7 @@ Once it's running successfully, we want to commit and push our Crawl submodule c
   2. Assuming you've set it up correctly, you should be able to update the app code by navigating to the base directory and going "git push"
 
 ## Releasing new apks
-1. Don't forget to update the versionCode and versionName in the manifest. versionCode is an integer simply incremented by 1, versionName is the same as the Crawl version, with a letter that is incremented for additional updates of the app
+1. Don't forget to update the versionCode and versionName in the manifest and README.md. versionCode is an integer simply incremented by 1, versionName is the same as the Crawl version, with a letter that is incremented for additional updates of the app
 2. Add a commit signifying the release version. The option "--allow-empty" might be handy here
 3. Export the application, using my keystore. The filename should use the same format (e.g. `CrawlApp-0-11-0.apk`)
 4. Upload the apk to this site. Add release notes here
