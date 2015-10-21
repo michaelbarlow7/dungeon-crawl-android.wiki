@@ -16,8 +16,8 @@ Once it's running successfully, we want to commit and push our Crawl submodule c
 
 1. Whilst within the submodule directory (android-crawl-console), ensure all proper modifications are added, and commit.
 2. Tag HEAD as '`<version>-android`'
-3. Push these changes to the gitorious repository (`git push git@gitorious.org:~barbs/crawl/android-crawl-console.git android` should work here).
-4. Run source/util/gen_ver.pl again, then do another build, so that the build version changes correctly
+3. Push these changes to the gitorious repository (`git push git@github.com:michaelbarlow7/crawl.git` should work here).
+4. Run `source/util/gen_ver.pl source/build.h` again from the crawl-ref directory, then do another build, so that the build version changes correctly
 5. Update the "totalFiles" variable in CrawlAppActivity.java to the number of files actually copied when running the app (this gets logged).
 6. Change the minimum install version in CrawlAppActivity 
 7. Change to the root (android) directory, add and commit and the submodule changes.
