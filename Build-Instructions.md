@@ -11,7 +11,7 @@ This should work with any operating system that can run Crytax's NDK. I have suc
 3. Clone the repository. The repository contains the actual code for Dungeon Crawl in a submodule, which in turn has submodules, which you'll need to build the code. So, for great justice, clone the code using * git clone --recursive git@github.com:michaelbarlow7/dungeon-crawl-android.git *. If you've cloned it without the --recursive flag, you'll need to get the submodules by entering the directory you just cloned and typing *git submodule update --init --recursive*
 4. Once you've done that, cd into *android-crawl-console* and run setup.sh. This will generate some necessary files and symlinks. In Mac OS X, in order to "make docs" successfully, I needed to modify the Makefile so that any references to "/Developer/SDKs" pointed instead to "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/". 
 5. You should be right to build the native library. Run the *ndk-build* executable from CrystaX's NDK that you downloaded from within the project. This can take up to about half an hour.
-6. Import the project into Eclipse (New Project->Android->Project from existing source, then navigate to the root directory of the project). 
+6. Import the project into Android Studio. 
 7. Run the project as an Android application. Hopefully, it works!
 
 By reviewing the branch, you should be able to see the modifications I've made to the code. As of September 13, 2012, the following files have been added
