@@ -21,9 +21,4 @@ By reviewing the branch, you should be able to see the modifications I've made t
   * main.h
 
 And the following files have been modified
-  * crash.cc:22
   * syscalls.h:24
-  * contrib/lua/src/llex.c:181
-  * contrib/sqlite/sqlite3.c:27246
-  * initfile.cc:1635
-  * libutill.cc (commented out any ANDROID code referring to SDL)
