@@ -21,7 +21,7 @@ Once it's running successfully, we want to commit and push our Crawl submodule c
 5. Update the "totalFiles" variable in CrawlAppActivity.java to the number of files actually copied when running the app (this gets logged).
 6. Change the minimum install version in CrawlAppActivity 
 7. Change to the root (android) directory, add and commit and the submodule changes.
-8. Push these changes to the Google Code repository.
+8. Push these changes to the Github repository.
 
 ## Merge Process
   1. Ensure you've checkout the android branch
