@@ -4,7 +4,7 @@ The aim of this project is to keep up with official stable release of Dungeon Cr
 ##  How to update crawl 
 1. cd to the submodule directory (if submodules have been downloaded properly it should be in `<root-dir>`/android-crawl-console)
 2. Checkout the master branch using `git checkout master`
-3. Pull in the latest version of the official repository, including tags, using `git pull -t <repo>`. At the time of writing, the official repository is at *git@github.com:crawl/crawl.git*. You may want to update the master on our fork by pushing to our fork.
+3. Pull in the latest version of the official repository, including tags, using `git pull -t <repo>`. At the time of writing, the official repository is at `git@github.com:crawl/crawl.git`. You may want to update the master on our fork by pushing to our fork.
 4. Run `git tag` and look for the version of Crawl that you're after. It should typically be named the same as the version you want (for example "0.11.0")
 5. Checkout the android branch using `git checkout android`
 6. Merge the tag you wanted into this branch. This can be tricky, since branches can have very old common ancestors and there might be conflicts. See the Merge Process section for an outline on how best to do this
